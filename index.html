@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nanashi Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="brand">
+            <i class="fa-brands fa-fort-awesome"></i>
+            <span>Nanashi</span>
+            <i class="fa-solid fa-bars menu-toggle"></i>
+        </div>
+        <div class="menu-items">
+            <div class="dashboard-box">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>Dashboard</span>
+            </div>
+            <ul>
+                <li><i class="fa-solid fa-chart-line"></i> Analytics</li>
+                <li><i class="fa-solid fa-user-group"></i> Users</li>
+                <li><i class="fa-solid fa-box-open"></i> Products</li>
+                <li><i class="fa-solid fa-bag-shopping"></i> Orders</li>
+                <li>
+                    <i class="fa-solid fa-list-check"></i> Forms 
+                   
+                </li>
+                <li><i class="fa-solid fa-layer-group"></i> Elements</li>
+                <li><i class="fa-solid fa-file-invoice"></i> Reports</li>
+                <li>
+                    <i class="fa-regular fa-comment-dots"></i> Messages 
+                    
+                </li>
+                <li><i class="fa-regular fa-calendar"></i> Calendar</li>
+                <li><i class="fa-regular fa-folder"></i> Files</li>
+            </ul>
+            <div class="section-title">ADMIN</div>
+            <ul>
+                <li><i class="fa-solid fa-gear"></i> Settings</li>
+                <li><i class="fa-solid fa-shield-halved"></i> Security</li>
+                <li><i class="fa-regular fa-circle-question"></i> Help</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="main-content">
+        
+        <header>
+            <div class="search-wrapper">
+                <input type="search" placeholder="Search... (Ctrl+K)">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            </div>
+            <div class="header-actions">
+                <div class="icon-btn"><i class="fa-regular fa-sun"></i></div>
+                <div class="icon-btn"><i class="fa-solid fa-expand"></i></div>
+                <div class="icon-btn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot">3</span>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                    <span class="user-name">John Doe</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <div class="content-body">
+            
+            <div class="page-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's what's happening.</p>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn-primary">+ New Item</button>
+                    <button class="btn-icon"><i class="fa-solid fa-rotate"></i></button>
+                    <button class="btn-icon"><i class="fa-solid fa-download"></i></button>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon bg-purple"><i class="fa-solid fa-user-group"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Total Users</span>
+                        <h3 class="stat-number">12,428</h3>
+                        <span class="stat-trend trend-up"><i class="fa-solid fa-arrow-trend-up"></i> +12.5%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-green"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Revenue</span>
+                        <h3 class="stat-number">$54,320</h3>
+                        <span class="stat-trend trend-up"><i class="fa-solid fa-arrow-trend-up"></i> +8.2%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-orange"><i class="fa-solid fa-bag-shopping"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Orders</span>
+                        <h3 class="stat-number">1,852</h3>
+                        <span class="stat-trend trend-down"><i class="fa-solid fa-arrow-trend-down"></i> -2.1%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-blue"><i class="fa-regular fa-clock"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Avg. Response</span>
+                        <h3 class="stat-number">2.3s</h3>
+                        <span class="stat-trend trend-up"><i class="fa-solid fa-arrow-trend-up"></i> +5.4%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                
+                <div class="charts-wrapper">
+                    
+                    <div class="chart-card">
+                        <h3>User Growth (Last 7 Days)</h3>
+                        <div class="chart-container">
+                             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQouWbvgBf1gdHE2bSzDMHUagdhl62IntDTQ&s" alt="User Growth Chart" class="chart-img">
+                        </div>
+                    </div>
+
+                    <div class="chart-card">
+                        <h3>Order Status Distribution</h3>
+                        <div class="chart-container">
+                            <img src="data:image/png;base64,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" alt="Order Status Chart" class="chart-img">
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="activity-card">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon bg-purple-light"><i class="fa-solid fa-user-plus"></i></div>
+                            <div class="activity-text">
+                                <h4>New user registered</h4>
+                                <span>2 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon bg-green-light"><i class="fa-solid fa-check-to-slot"></i></div>
+                            <div class="activity-text">
+                                <h4>Order #1234 completed</h4>
+                                <span>5 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon bg-orange-light"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                            <div class="activity-text">
+                                <h4>Server maintenance scheduled</h4>
+                                <span>1 hour ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
